@@ -15,6 +15,8 @@ described in [mathharness's benchmark folder](https://github.com/osick/mathharne
 
 ## The runs
 
+[The log](benchmark-results/README.md) goes through them one by one: each table, what it showed, what limits it.
+
 | Folder | What was run |
 |---|---|
 | `2026-11-17` | Four small problems, Claude Code with Opus 5.5 |
